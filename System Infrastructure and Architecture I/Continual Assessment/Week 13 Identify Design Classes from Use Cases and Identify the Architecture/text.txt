@@ -1,0 +1,16 @@
+Instructions
+Open the final use case analysis file (second iteration) For the Festival App or E Learning app (Formal Element 1)
+
+Consider one Use Case. Identify the major attributes or data related to one Use Case.
+
+Group related attributes together and consider a class name that would be appropriate.
+
+For each attribute a get...( ), set...( ), askUser...( ) and a displayDetails ( ) is required.
+
+Draw any classes identified.
+
+Draw the relationships between the classes, (after the Friday lecture )
+
+Submission at end of lab
+
+Second submission before 9pm Sunday 15th December

@@ -1,0 +1,16 @@
+Instructions
+Create the Action Plans from the Work Breakdown Structure
+
+Schedule the action plans in MS project.
+
+1. The action plan is the project plan and can now be scheduled in a planning tool such as MS project.
+
+Use the attached Tutorial to use MS project.
+
+2. Allocate Resources to the tasks, using the Resource sheet.
+
+3. Allocate costs and calculate the total project costs by adding summary tasks.
+
+4. Identify the costs and export the costs to excel. Use "save as" and change the file type to excel. Use the default map, "task by cost..."
+
+Submission: End of Lab session

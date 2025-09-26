@@ -1,0 +1,12 @@
+Instructions
+Dear student,
+
+Please follow the instructions on the file "Creating and populating data structures". For this lab, you will have to:
+
+create 3 (three) tables to solve the problem described in the case study, considering the attributes required and the primary key of each table
+insert at least 5 rows into each table
+You don't need to worry about foreign keys for now, we will work on those next week.
+
+Remember to submit the lab by 4 p.m. and demonstrate it to your lab instructor.
+
+Enjoy it!

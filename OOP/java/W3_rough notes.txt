@@ -1,0 +1,229 @@
+
+
+
+
+public class Student
+
+   private String name;
+   private Date dateOfBirth;
+   private int startYear;
+   private String address;
+   private String programme;
+   
+   // constructor 
+   public Student (String name, Date dateOfBirth, int startYear, String address, String programme) {
+   
+       setName(name); // good to use the setters from the constructor in case there is any validation in the setter method
+	   set....etc ..... etc  // call other setter methods
+	   
+	}  // end of the constructor   
+	  
+	// getters and setter method
+	
+	public String getName();
+	   return name;
+	   
+	}
+	
+	public void setName (String name)
+	   this.name = name;
+	}
+	// other getters and setters etc. 
+
+    // possibly other methods ..	
+	
+	}  end of the student clas 
+	
+	______________________________________________________________
+	
+	public class Staff    {
+	
+		private String name;    // same as student
+		private Date dateOfBirth;  // same as student
+		private int startYear;   // same as student
+		private String address;   // same as student
+		private String role;    // these two are different to student
+		private String schoolName;  // "
+		
+		// constructor
+		
+		public Staff (String name, Date dateOfBirth, int startYear, String address, String role, String schoolName) {
+		
+		// use the setters to set the values
+		
+				setName(name); // good to use the setters from the constructor in case there is any validation in the setter method
+				set....etc ..... etc  // call other setter methods
+		
+		}  // end of constructor
+		
+		// gettets and setters
+		
+			// getters and settesr
+	
+	public String getName();
+	   return name;
+	   
+	}
+	
+	public void setName (String name)
+	   this.name = name;
+	}
+	// other getters and setters etc. 
+
+    // possibly other methods ..	
+	
+	_______________________________________________________________________________
+	
+	public class Person   // inherits from "Object" class but no need to say that - every class does...!
+	
+	// write out the code.. attributes, a full constructor , and list the getters and settesr (just the method headers)....don't have to write out 
+	all the code 
+		
+	// attributes
+		private String name;
+		private Date dateOfBirth;
+		private int startYear;
+		private String address;
+ 
+        	
+		public Person (String name, Date dateOfBirth, int startYear, String address) {
+		
+		// use the setters to set the values
+		
+				setName(name); // good to use the setters from the constructor in case there is any validation in the setter method
+				set....etc ..... etc  // call other setter methods
+		
+		}  // end of constructor
+		
+		
+		public void setName(String name)
+		public String getName ();
+		public void setDateOfBIrth(Date dataOfBIrth)
+		etc etc
+		
+		// override the toString() method
+		
+		public String toString() {          
+		  return "this person's name is " + getName() + " and their address is " + ... etc etc. 
+		  
+		}
+		
+		
+		
+		
+		
+	
+	
+	   _______________________________________________________________________________
+	
+	  public class Student extends Person   // "extends" is inheritance in java
+
+	
+		   private String programme; // only need to specify the extra attributes that we're not getting from Person
+
+		   
+	// constructor 
+		public Student (String name, Date dateOfBirth, int startYear, String address, String programme) {
+   
+         super(name, dataOfBIrth, startYear, address);   // this is calling the Person constructor ... 
+		 setProgramme(programme);
+		 	   
+	}  // end of the constructor   
+	  
+	  
+	  
+	// getters and setter method   // we already "have" getters and setters for all but one of the attributes. 
+	
+	 public String getProgramme() {
+	   return this.programme;
+	  }
+	  
+	  public void setProgramme(String programme) {
+	     this.programme = programme;
+	}	 
+	
+    // possibly other methods ..	
+	
+	}  end of the student class 
+
+
+   _______________________________________________________________________________]
+   
+   write the Staff class   (which is now a subclass of Person) - 
+   
+   public class Staff extends Person   {
+   
+  		private String role;    // these two are different to student
+		private String schoolName;  // "
+		
+		
+   
+   
+   etc
+   
+   
+   ///////////////////////////////////////////////
+   
+   toString() method in the Person class
+   
+   public String toString() {
+    return "this person is called " + name + " and lives at  " + address + ", date of birth is " + dataOfBIrth + " and started in " + startYear
+   
+    }
+	
+	///////////
+	
+	somewhere else.... you'd have a person object using this e.g. 
+	Person p1 = new Person ("john", "21 meadowvale, 22/01/2000, 2022);  creating a person object;
+	System.out.print(p1.toString());   // and would come the nice string  ... etc
+	
+________________________________________________________________________________
+	 
+   //toString() method in the Staff class  - and you want to avoid rewriting code... 
+   
+   public String toString() {
+    return super.toString + " and their role is " + role + " and they work in the + schoolName;
+    }
+	
+____________________________________________________________________________________
+
+ // somewhere else.. where you've a staff   person 
+ 
+  Staff s1 = new Staff ("Jay", "18 meadowvale, 22/01/2023, 2025, "lecturer", "school of computer science");
+  System.out.print(s1.toString());   // and you're calling to toString in the STAFF class..  because the system looks first
+     // in the class that the object is an instance of  - i.e. Staff
+	// toString method in Staff class is OVERRIDING the toString in person
+	
+  
+  
+  ______________________________________________________________
+  
+   abstract class Shape {
+   
+      abstract double calculateArea();
+	  abstract double calculateCircumference();
+	  
+	}
+	
+	______________________________________________________________
+	
+	public class Circle extends Shape {
+	
+	    private double radius;
+		private int mixPointX; 
+		private int mixPointY;
+        private static double pi = 3.14349583489574;
+
+        // i MUST implement this method in this class, because inherting from Shape, and shape has an abstract method called CalculateArea()
+        public double calculateArea() {
+		   return pi*pi*radius;
+		}
+		
+		
+		
+	
+	
+	
+	
+	    
+	  

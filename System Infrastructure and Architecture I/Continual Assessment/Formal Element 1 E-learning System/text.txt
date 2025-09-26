@@ -1,0 +1,9 @@
+Instructions
+Complete the feasibility study for the E-Learning System.
+
+Complete the Systems modelling, second iteration and a third iteration of the Use Case analysis in a separate report, the System Modelling report.
+
+The third iteration of the Use Cases should have 6 Use cases and 2 or 3 actors 
+
+Submit both reports (Feasibility and System Modelling)  before 9pm Sunday November 10th
+

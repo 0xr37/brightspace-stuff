@@ -1,0 +1,22 @@
+Instructions
+The full project scheduling in MS project will be completed in the Lab next week.
+
+1. Create and Use the action plans for each of the work packages.
+
+Note the work packages and the activities in them can be copied into the action plan tables.
+
+Identify: key resources such as personnel Role, equipment and tools.
+
+Duration of task activities
+
+Personnel roles responsible for the task
+
+Aim to us just one type of role for a task
+
+2. The action plan is the project plan and can then be scheduled in a planning tool such as MS project.
+
+3. Use the attached Tutorial to use MS project, and schedule one work package in the lab
+
+4. Allocate Resources to the tasks.
+
+Submission: End of Lab session
